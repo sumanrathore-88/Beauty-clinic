@@ -1,0 +1,195 @@
+@use "@/styles/variables" as *;
+
+.wrapper {
+  overflow-x: auto;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-sm;
+}
+
+.table {
+  width: 100%;
+
+  min-width: 1180px;
+
+  border-collapse: collapse;
+
+  thead {
+    background: $background;
+
+    th {
+      padding: 18px 22px;
+
+      text-align: left;
+
+      color: $text-primary;
+
+      font-size: 14px;
+
+      font-weight: 600;
+
+      white-space: nowrap;
+    }
+  }
+
+  tbody {
+    tr {
+      border-top: 1px solid
+        $border-color;
+
+      transition: $transition;
+
+      &:hover {
+        background: #fafcff;
+      }
+    }
+
+    td {
+      padding: 18px 22px;
+
+      white-space: nowrap;
+
+      vertical-align: middle;
+    }
+  }
+}
+
+.product {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  img {
+    border-radius: 14px;
+
+    object-fit: cover;
+  }
+
+  h4 {
+    margin: 0 0 4px;
+
+    color: $text-primary;
+  }
+
+  span {
+    color: $text-secondary;
+
+    font-size: 13px;
+  }
+}
+
+.price {
+  font-weight: 700;
+
+  color: $primary-dark;
+}
+
+.badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 110px;
+
+  padding: 8px 14px;
+
+  border-radius: $radius-round;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.instock {
+  background: #dcfce7;
+
+  color: #16a34a;
+}
+
+.lowstock {
+  background: #ffedd5;
+
+  color: #ea580c;
+}
+
+.outofstock {
+  background: #fee2e2;
+
+  color: #dc2626;
+}
+
+.actions {
+  display: flex;
+
+  gap: 10px;
+
+  button {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: $transition;
+
+    &:nth-child(1) {
+      background: #eef2ff;
+      color: #4f46e5;
+    }
+
+    &:nth-child(2) {
+      background: #fff7ed;
+      color: #ea580c;
+    }
+
+    &:nth-child(3) {
+      background: #fee2e2;
+      color: #dc2626;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.empty {
+  padding: 80px 24px;
+
+  text-align: center;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-sm;
+
+  h2 {
+    margin-bottom: 12px;
+
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+  }
+}
+
+@media (max-width: 768px) {
+  .table {
+    min-width: 1100px;
+  }
+}

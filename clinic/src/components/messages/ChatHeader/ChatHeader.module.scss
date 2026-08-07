@@ -1,0 +1,120 @@
+@use "@/styles/variables" as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 24px 30px;
+
+  background: $surface;
+
+  border-bottom: 1px solid $border-color;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  min-width: 0;
+
+  img {
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+}
+
+.info {
+  min-width: 0;
+
+  h3 {
+    margin: 0 0 6px;
+
+    color: $text-primary;
+
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  span {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: $text-secondary;
+
+    font-size: 14px;
+
+    i {
+      width: 10px;
+      height: 10px;
+
+      border-radius: 50%;
+
+      background: #22c55e;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  button {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #f5f7fb;
+
+    cursor: pointer;
+
+    transition: $transition;
+
+    svg {
+      font-size: 20px;
+      color: $text-primary;
+    }
+
+    &:hover {
+      background: $primary;
+
+      svg {
+        color: #fff;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 18px;
+  }
+
+  .actions {
+    gap: 8px;
+
+    button {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .info h3 {
+    font-size: 18px;
+  }
+}

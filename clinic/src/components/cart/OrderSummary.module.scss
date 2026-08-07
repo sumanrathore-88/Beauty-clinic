@@ -1,0 +1,145 @@
+@use "@/styles/variables" as *;
+
+.card {
+  padding: 28px;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-sm;
+}
+
+.card h2 {
+  margin-bottom: 24px;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  color: $text-primary;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+
+  margin-bottom: 28px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 16px;
+
+  padding-bottom: 16px;
+
+  border-bottom: 1px solid $border-color;
+
+  h4 {
+    margin: 0 0 6px;
+
+    font-size: 16px;
+
+    color: $text-primary;
+  }
+
+  span {
+    font-size: 14px;
+
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $primary-dark;
+  }
+}
+
+.summary {
+  margin-bottom: 30px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 16px;
+
+  span {
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+  }
+}
+
+.total {
+  padding-top: 18px;
+
+  border-top: 1px solid $border-color;
+
+  span,
+  strong {
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+.placeOrder {
+  width: 100%;
+  height: 52px;
+
+  border: none;
+
+  border-radius: $radius-md;
+
+  background: $primary;
+
+  color: $text-primary;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary-dark;
+
+    color: #fff;
+  }
+}
+
+.back {
+  display: block;
+
+  margin-top: 16px;
+
+  text-align: center;
+
+  text-decoration: none;
+
+  color: $text-secondary;
+
+  transition: $transition;
+
+  &:hover {
+    color: $primary-dark;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+
+  .total span,
+  .total strong {
+    font-size: 18px;
+  }
+}

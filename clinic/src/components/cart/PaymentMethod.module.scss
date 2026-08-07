@@ -1,0 +1,153 @@
+@use "@/styles/variables" as *;
+
+.card {
+  padding: 30px;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-sm;
+
+  h2 {
+    margin-bottom: 24px;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+}
+
+.methods {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 16px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 18px;
+
+  border: 2px solid $border-color;
+
+  border-radius: $radius-lg;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  input {
+    display: none;
+  }
+
+  &:hover {
+    border-color: $primary-dark;
+  }
+}
+
+.active {
+  border-color: $primary-dark;
+
+  background: $primary-light;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+
+  border-radius: 50%;
+
+  background: $surface;
+
+  color: $primary-dark;
+
+  font-size: 22px;
+}
+
+.form {
+  margin-top: 30px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+
+  margin-bottom: 18px;
+
+  label {
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: $text-primary;
+  }
+
+  input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid $border-color;
+
+    border-radius: $radius-md;
+
+    outline: none;
+
+    transition: $transition;
+
+    &:focus {
+      border-color: $primary-dark;
+    }
+  }
+}
+
+.row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+.info {
+  margin-top: 24px;
+
+  padding: 18px;
+
+  border-radius: $radius-md;
+
+  background: $background;
+
+  color: $text-secondary;
+
+  line-height: 1.7;
+
+  strong {
+    color: $text-primary;
+  }
+}
+
+@media (max-width: 768px) {
+  .methods {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}

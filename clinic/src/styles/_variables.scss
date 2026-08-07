@@ -1,0 +1,201 @@
+/* ==========================================================
+   BYUTIE DESIGN SYSTEM
+========================================================== */
+
+/* ===============================
+   TYPOGRAPHY
+================================ */
+
+$font-primary: "Inter", sans-serif;
+
+/* ===============================
+   PRIMARY COLORS
+================================ */
+
+$primary-dark: #f8a896;
+$primary: #ffd3c8;
+$primary-light: #fff1ec;
+
+/* ===============================
+   SECONDARY COLORS
+================================ */
+
+$secondary-dark: #8fd9b5;
+$secondary: #c9efe1;
+$secondary-light: #edf9f4;
+
+/* ===============================
+   SURFACE
+================================ */
+
+$surface: #ffffff;
+
+$background: #f8f8f6;
+
+$background-subtle: #fcfcfb;
+
+/* Backward Compatibility */
+
+$bg-subtle: $background-subtle;
+
+/* ===============================
+   TEXT COLORS
+================================ */
+
+$text-primary: #2f3136;
+
+$text-secondary: #8b919d;
+
+$text-tertiary: #c2c7cf;
+
+/* Backward Compatibility */
+
+$text-muted: $text-tertiary;
+
+/* ===============================
+   BORDER
+================================ */
+
+$border: #edf1f3;
+
+/* Backward Compatibility */
+
+$border-color: $border;
+
+/* ===============================
+   STATUS COLORS
+================================ */
+
+$success: #22c55e;
+$success-light: #dcfce7;
+
+$warning: #f59e0b;
+$warning-light: #fef3c7;
+
+$danger: #ef4444;
+$danger-light: #fee2e2;
+
+$info: #3b82f6;
+$info-light: #dbeafe;
+
+/* Old Dashboard Colors */
+
+$chart-green: #bfead9;
+$chart-peach: #ffd3c8;
+$chart-orange: #ffb48f;
+$chart-purple: #cabfff;
+$chart-blue: #b8dfff;
+
+/* ===============================
+   LAYOUT
+================================ */
+
+$sidebar-width: 290px;
+
+$sidebar-collapse: 92px;
+
+$header-height: 84px;
+
+$container-width: 1440px;
+
+/* ===============================
+   BORDER RADIUS
+================================ */
+
+$radius-xs: 6px;
+
+$radius-sm: 10px;
+
+$radius-md: 14px;
+
+$radius-lg: 18px;
+
+$radius-xl: 24px;
+
+$radius-2xl: 30px;
+
+$radius-full: 999px;
+
+/* Backward Compatibility */
+
+$radius-round: $radius-full;
+
+/* ===============================
+   SPACING
+================================ */
+
+$space-4: 4px;
+
+$space-8: 8px;
+
+$space-12: 12px;
+
+$space-16: 16px;
+
+$space-20: 20px;
+
+$space-24: 24px;
+
+$space-28: 28px;
+
+$space-32: 32px;
+
+$space-40: 40px;
+
+$space-48: 48px;
+
+$space-56: 56px;
+
+$space-64: 64px;
+
+/* ===============================
+   SHADOWS
+================================ */
+
+$shadow-xs: 0 2px 6px rgba(15, 23, 42, .03);
+
+$shadow-sm: 0 8px 24px rgba(15, 23, 42, .05);
+
+$shadow-md: 0 12px 32px rgba(15, 23, 42, .08);
+
+$shadow-lg: 0 20px 50px rgba(15, 23, 42, .12);
+
+/* ===============================
+   TRANSITIONS
+================================ */
+
+$transition-fast: .2s ease;
+
+$transition: .3s ease;
+
+$transition-slow: .45s ease;
+
+/* ===============================
+   Z-INDEX
+================================ */
+
+$z-dropdown: 100;
+
+$z-sticky: 500;
+
+$z-sidebar: 900;
+
+$z-fixed: 1000;
+
+$z-modal: 1100;
+
+$z-toast: 1200;
+
+/* ===============================
+   BREAKPOINTS
+================================ */
+
+$mobile: 576px;
+
+$tablet: 768px;
+
+$laptop: 992px;
+
+$desktop: 1200px;
+
+$wide: 1400px;

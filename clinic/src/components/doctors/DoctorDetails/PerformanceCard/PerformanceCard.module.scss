@@ -1,0 +1,41 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+
+  h3 {
+    margin: 0 0 24px;
+    color: $text-primary;
+    font-size: 20px;
+  }
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  svg {
+    color: $primary;
+    font-size: 22px;
+  }
+
+  span {
+    font-size: 20px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  small {
+    color: $text-secondary;
+  }
+}

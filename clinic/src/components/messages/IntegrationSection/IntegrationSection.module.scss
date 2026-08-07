@@ -1,0 +1,85 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+
+  border: 1px solid $border-color;
+  border-radius: 20px;
+
+  padding: 20px;
+}
+
+.heading {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  color: $text-primary;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.item {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  padding: 12px 14px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: rgba($primary, 0.08);
+  }
+}
+
+.active {
+  background: rgba($primary, 0.14);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  svg {
+    color: $primary;
+    font-size: 18px;
+  }
+
+  span {
+    color: $text-primary;
+    font-size: 14px;
+    font-weight: 500;
+  }
+}

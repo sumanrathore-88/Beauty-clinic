@@ -1,0 +1,173 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+}
+
+.avatar {
+  position: relative;
+
+  width: 120px;
+  height: 120px;
+
+  margin-bottom: 18px;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 5px solid #eef9f4;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.card h4 {
+  margin: 0 0 6px;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  color: $text-primary;
+}
+
+.specialization {
+  margin-bottom: 18px;
+
+  color: $text-secondary;
+  font-size: 15px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 24px;
+
+  svg {
+    color: #ffb547;
+    fill: #ffb547;
+  }
+
+  span {
+    font-weight: 700;
+    color: $text-primary;
+  }
+}
+
+.info {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  margin-bottom: 24px;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  svg {
+    color: $primary;
+  }
+
+  span {
+    color: $text-secondary;
+    font-size: 14px;
+  }
+}
+
+.buttons {
+  width: 100%;
+
+  display: flex;
+  gap: 12px;
+
+  margin-bottom: 18px;
+
+  a {
+    flex: 1;
+
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border-radius: 999px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .25s;
+  }
+}
+
+.call {
+  background: #eef9f4;
+  color: $primary;
+
+  &:hover {
+    background: $primary;
+    color: white;
+  }
+}
+
+.mail {
+  background: #eef4ff;
+  color: #4b7bec;
+
+  &:hover {
+    background: #4b7bec;
+    color: white;
+  }
+}
+
+.profile {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 999px;
+
+  background: $primary;
+
+  color: white;
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: .25s;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}

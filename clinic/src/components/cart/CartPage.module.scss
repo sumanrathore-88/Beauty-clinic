@@ -1,0 +1,352 @@
+@use "@/styles/variables" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    margin-bottom: 8px;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty {
+  min-height: 450px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 60px;
+
+  background: $surface;
+  border-radius: 24px;
+
+  text-align: center;
+
+  svg {
+    font-size: 70px;
+    color: $primary;
+  }
+
+  h2 {
+    font-size: 28px;
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+  }
+}
+
+.shop {
+  margin-top: 12px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  background: $primary;
+  color: #fff;
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: .3s;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 360px;
+  gap: 28px;
+  align-items: start;
+}
+
+/* ===========================
+   Cart Items
+=========================== */
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 140px 1fr auto auto auto;
+  gap: 22px;
+  align-items: center;
+
+  padding: 22px;
+
+  background: $surface;
+  border-radius: 22px;
+
+  img {
+    width: 140px;
+    height: 100px;
+
+    border-radius: 18px;
+
+    object-fit: cover;
+  }
+}
+
+.info {
+  h3 {
+    margin-bottom: 10px;
+
+    font-size: 22px;
+    color: $text-primary;
+  }
+
+  p {
+    margin-bottom: 14px;
+
+    color: $text-secondary;
+    line-height: 1.6;
+  }
+
+  strong {
+    font-size: 22px;
+    color: $primary;
+  }
+}
+
+/* ===========================
+   Quantity
+=========================== */
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  button {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: $background;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:hover {
+      background: $primary;
+      color: #fff;
+    }
+  }
+
+  span {
+    width: 30px;
+
+    text-align: center;
+
+    font-weight: 700;
+    color: $text-primary;
+  }
+}
+
+/* ===========================
+   Price
+=========================== */
+
+.total {
+  font-size: 24px;
+  font-weight: 700;
+  color: $primary;
+}
+
+/* ===========================
+   Remove
+=========================== */
+
+.remove {
+  width: 46px;
+  height: 46px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 82, 82, .12);
+  color: #ff5252;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: .3s;
+
+  &:hover {
+    background: #ff5252;
+    color: #fff;
+  }
+}
+
+/* ===========================
+   Summary
+=========================== */
+
+.summary {
+  position: sticky;
+  top: 30px;
+
+  padding: 28px;
+
+  background: $surface;
+  border-radius: 24px;
+
+  h2 {
+    margin-bottom: 28px;
+
+    font-size: 24px;
+    color: $text-primary;
+  }
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+
+  span {
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+  }
+}
+
+.totalRow {
+  margin-top: 24px;
+  padding-top: 24px;
+
+  border-top: 1px solid $border-color;
+
+  span,
+  strong {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  strong {
+    color: $primary;
+  }
+}
+
+.checkout {
+  width: 100%;
+  height: 54px;
+
+  margin-top: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 999px;
+
+  background: $primary;
+
+  color: #fff;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: .3s;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 1200px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+
+    img {
+      width: 100%;
+      height: 220px;
+    }
+  }
+
+  .quantity {
+    justify-content: flex-start;
+  }
+
+  .total {
+    text-align: left;
+  }
+
+  .remove {
+    margin-top: 10px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+}

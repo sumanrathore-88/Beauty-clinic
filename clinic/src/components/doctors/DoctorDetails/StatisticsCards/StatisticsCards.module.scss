@@ -1,0 +1,93 @@
+@use "@/styles/variables" as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 24px;
+
+  background: $surface;
+
+  border-radius: 22px;
+
+  box-shadow: $shadow-sm;
+
+  transition: .25s;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.content {
+  h3 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  span {
+    font-size: 14px;
+    color: $text-secondary;
+  }
+}
+
+/* Themes */
+
+.green .icon {
+  background: #e9faf4;
+  color: #2b8f71;
+}
+
+.blue .icon {
+  background: #eef4ff;
+  color: #4b7bec;
+}
+
+.yellow .icon {
+  background: #fff8e6;
+  color: #f4b400;
+}
+
+.pink .icon {
+  background: #ffecef;
+  color: #ef6b81;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

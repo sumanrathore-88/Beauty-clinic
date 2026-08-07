@@ -1,0 +1,94 @@
+@use "@/styles/variables" as *;
+
+.social {
+  width: 100%;
+}
+
+.divider {
+  position: relative;
+
+  margin: 32px 0 28px;
+
+  text-align: center;
+
+  span {
+    position: relative;
+    z-index: 2;
+
+    padding: 0 18px;
+
+    background: $surface;
+
+    color: $text-secondary;
+
+    font-size: 14px;
+  }
+
+  &::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    width: 100%;
+    height: 1px;
+
+    background: $border-color;
+  }
+}
+
+.buttons {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 16px;
+}
+
+.buttons button {
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: 1px solid $border-color;
+
+  border-radius: $radius-md;
+
+  background: $surface;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: $text-primary;
+
+  transition: $transition;
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+.google:hover {
+  background: #fef2f2;
+  border-color: #ea4335;
+  color: #ea4335;
+}
+
+.facebook:hover {
+  background: #eff6ff;
+  border-color: #1877f2;
+  color: #1877f2;
+}
+
+@media (max-width: 576px) {
+  .buttons {
+    grid-template-columns: 1fr;
+  }
+}

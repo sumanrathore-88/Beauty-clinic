@@ -1,0 +1,99 @@
+@use "@/styles/variables" as *;
+
+.banner {
+  position: relative;
+
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    $primary-light 0%,
+    $secondary-light 100%
+  );
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255,255,255,.45),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(255,255,255,.35),
+      transparent 35%
+    );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 520px;
+
+  padding: 40px;
+
+  text-align: center;
+}
+
+.text {
+  margin-top: 48px;
+  margin-bottom: 48px;
+
+  h1 {
+    margin-bottom: 18px;
+
+    font-size: 48px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: $text-secondary;
+  }
+}
+
+.card {
+  padding: 30px;
+
+  background: rgba(255,255,255,.75);
+
+  backdrop-filter: blur(16px);
+
+  border-radius: $radius-2xl;
+
+  box-shadow: $shadow-lg;
+
+  h3 {
+    margin-bottom: 16px;
+
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 992px) {
+  .banner {
+    display: none;
+  }
+}

@@ -1,0 +1,95 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    border: none;
+    background: transparent;
+    color: #ffb9b2;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    padding: 18px 0;
+    text-align: left;
+    color: $text-secondary;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #edf1f7;
+  }
+
+  td {
+    padding: 20px 0;
+    border-bottom: 1px solid #edf1f7;
+    color: $text-primary;
+    font-size: 15px;
+    vertical-align: middle;
+  }
+}
+
+.patient {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  span {
+    font-weight: 600;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 110px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.completed {
+  background: #dff5ee;
+  color: #169b84;
+}
+
+.inprogress {
+  background: #ece6ff;
+  color: #6d4dff;
+}
+
+.pending {
+  background: #fff3d8;
+  color: #d99a00;
+}

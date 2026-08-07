@@ -1,0 +1,210 @@
+@use "@/styles/variables" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 24px;
+
+  padding: 20px 24px;
+
+  background: $surface;
+
+  border-radius: 24px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+}
+
+.today {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #e7f7ef;
+
+  color: #2b7d57;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.month {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  border: none;
+
+  background: transparent;
+
+  font-size: 28px;
+  font-weight: 600;
+
+  color: $text-primary;
+
+  cursor: pointer;
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+
+  width: 280px;
+  height: 46px;
+
+  padding: 0 16px;
+
+  border: 1px solid
+    $border-color;
+
+  border-radius: 999px;
+
+  background: $background;
+
+  svg {
+    color: $text-secondary;
+  }
+
+  input {
+    flex: 1;
+
+    margin-left: 12px;
+
+    border: none;
+
+    background: transparent;
+
+    outline: none;
+
+    font-size: 14px;
+  }
+}
+
+.select {
+  position: relative;
+
+  select {
+    appearance: none;
+
+    height: 46px;
+
+    padding: 0 40px 0 18px;
+
+    border: 1px solid
+      $border-color;
+
+    border-radius: 999px;
+
+    background: #e7f7ef;
+
+    color: $text-primary;
+
+    cursor: pointer;
+
+    outline: none;
+  }
+
+  svg {
+    position: absolute;
+
+    right: 14px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+  }
+}
+
+.navigation {
+  display: flex;
+
+  gap: 10px;
+
+  button {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #8eddbd;
+
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: $transition;
+
+    &:hover {
+      background: $primary;
+    }
+
+    svg {
+      font-size: 18px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .right {
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex: 1;
+    width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .left,
+  .right {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search,
+  .select {
+    width: 100%;
+  }
+
+  .select select {
+    width: 100%;
+  }
+
+  .navigation {
+    justify-content: center;
+  }
+}

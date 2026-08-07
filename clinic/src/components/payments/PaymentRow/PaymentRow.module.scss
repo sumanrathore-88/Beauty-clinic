@@ -1,0 +1,154 @@
+@use "@/styles/variables" as *;
+
+.checkbox {
+  text-align: center;
+
+  input {
+    width: 18px;
+    height: 18px;
+
+    cursor: pointer;
+
+    accent-color: $primary;
+  }
+}
+
+.invoice {
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.patient {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  img {
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  span {
+    font-weight: 500;
+    color: $text-primary;
+  }
+}
+
+.amount {
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.paymentMethod {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 120px;
+
+  padding: 8px 14px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.creditcard {
+  background: #e8f1ff;
+  color: #2563eb;
+}
+
+.paypal {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.banktransfer {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 90px;
+
+  padding: 8px 14px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.paid {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.overdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  button {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #f8fafc;
+
+    cursor: pointer;
+
+    transition: $transition;
+
+    svg {
+      font-size: 18px;
+      color: $text-primary;
+    }
+
+    &:hover {
+      background: $primary;
+
+      svg {
+        color: #fff;
+      }
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .patient {
+    min-width: 180px;
+  }
+
+  .paymentMethod {
+    min-width: 110px;
+  }
+
+  .status {
+    min-width: 85px;
+  }
+}

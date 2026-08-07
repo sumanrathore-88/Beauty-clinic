@@ -1,0 +1,126 @@
+@use "@/styles/variables" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  width: 100%;
+  min-height: 100%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr) 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.leftColumn,
+.centerColumn,
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.centerColumn {
+  min-width: 0;
+}
+
+.leftColumn,
+.rightColumn {
+  position: sticky;
+  top: 24px;
+}
+
+.leftColumn > *,
+.centerColumn > *,
+.rightColumn > * {
+  width: 100%;
+}
+
+/* ---------- Large Desktop ---------- */
+
+@media (max-width: 1440px) {
+  .layout {
+    grid-template-columns: 300px minmax(0, 1fr) 320px;
+  }
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+
+  .rightColumn {
+    grid-column: 1 / -1;
+
+    position: static;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .leftColumn {
+    position: static;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .leftColumn,
+  .centerColumn,
+  .rightColumn {
+    position: static;
+  }
+
+  .rightColumn {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+  .page {
+    gap: 20px;
+  }
+
+  .layout {
+    gap: 20px;
+  }
+
+  .leftColumn,
+  .centerColumn,
+  .rightColumn {
+    gap: 20px;
+  }
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 576px) {
+  .page {
+    gap: 16px;
+  }
+
+  .layout {
+    gap: 16px;
+  }
+
+  .leftColumn,
+  .centerColumn,
+  .rightColumn {
+    gap: 16px;
+  }
+}

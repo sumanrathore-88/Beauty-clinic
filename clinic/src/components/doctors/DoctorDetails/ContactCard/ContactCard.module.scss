@@ -1,0 +1,89 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 14px;
+
+  background: rgba(95, 196, 184, 0.12);
+
+  color: $primary;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.item div:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.item label {
+  margin-bottom: 4px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: $text-secondary;
+}
+
+.item span {
+  font-size: 15px;
+  line-height: 1.6;
+
+  color: $text-primary;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+
+  .item {
+    gap: 12px;
+  }
+
+  .icon {
+    width: 42px;
+    height: 42px;
+  }
+}

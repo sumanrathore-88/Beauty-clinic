@@ -1,0 +1,118 @@
+@use "@/styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.55);
+
+  z-index: 1000;
+}
+
+.modal {
+  width: 720px;
+  max-width: 95%;
+
+  background: $surface;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  h2 {
+    margin: 0 0 24px;
+
+    font-size: 26px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 18px;
+
+  input,
+  select {
+    width: 100%;
+    height: 50px;
+
+    padding: 0 16px;
+
+    border: 1px solid $border-color;
+    border-radius: 12px;
+
+    background: #fff;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: $transition;
+
+    &:focus {
+      border-color: $primary;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+
+  gap: 14px;
+
+  margin-top: 28px;
+}
+
+.cancel,
+.save {
+  height: 46px;
+
+  padding: 0 24px;
+
+  border: none;
+  border-radius: 999px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: $transition;
+}
+
+.cancel {
+  background: #eef2f7;
+  color: $text-primary;
+}
+
+.save {
+  background: $primary;
+  color: #fff;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .cancel,
+  .save {
+    width: 100%;
+  }
+}

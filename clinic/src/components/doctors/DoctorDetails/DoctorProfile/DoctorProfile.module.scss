@@ -1,0 +1,132 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 28px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: $shadow-sm;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 16px;
+
+  border-radius: 999px;
+
+  background: #dff7ef;
+  color: #2b8f71;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  margin-bottom: 24px;
+}
+
+.image {
+  position: relative;
+
+  width: 170px;
+  height: 170px;
+
+  margin: 0 auto 24px;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.card h2 {
+  margin-bottom: 8px;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  color: $text-primary;
+}
+
+.specialization {
+  margin-bottom: 20px;
+
+  color: $text-secondary;
+  font-size: 15px;
+}
+
+.rating {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 28px;
+
+  svg {
+    color: #ffb547;
+    fill: #ffb547;
+  }
+
+  span {
+    font-weight: 700;
+  }
+
+  small {
+    color: $text-secondary;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin-bottom: 30px;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  svg {
+    color: $primary;
+    font-size: 18px;
+  }
+
+  span {
+    color: $text-primary;
+    font-size: 15px;
+  }
+}
+
+.button {
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $primary;
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}

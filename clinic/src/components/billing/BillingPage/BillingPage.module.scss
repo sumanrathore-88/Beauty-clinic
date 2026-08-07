@@ -1,0 +1,26 @@
+@use "@/styles/variables" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+
+  gap: 24px;
+
+  width: 100%;
+  min-height: 100%;
+
+  padding: 24px;
+}
+
+@media (max-width:1200px) {
+  .page {
+    padding: 20px;
+  }
+}
+
+@media (max-width:768px) {
+  .page {
+    padding: 16px;
+    gap: 18px;
+  }
+}

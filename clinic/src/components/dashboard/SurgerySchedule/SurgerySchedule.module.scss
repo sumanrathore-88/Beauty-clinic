@@ -1,0 +1,155 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: $text-primary;
+    margin-bottom: 4px;
+  }
+
+  p {
+    font-size: 14px;
+    color: $text-secondary;
+  }
+}
+
+.add {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 18px;
+  border-bottom: 1px solid $border-color;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.checkbox {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  border: 2px solid $border-color;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    font-size: 14px;
+  }
+}
+
+.checked {
+  background: $secondary;
+  border-color: $secondary;
+}
+
+.info {
+  h4 {
+    font-size: 17px;
+    font-weight: 600;
+    color: $text-primary;
+    margin-bottom: 4px;
+  }
+
+  span {
+    font-size: 14px;
+    color: $text-secondary;
+  }
+}
+
+.right {
+  text-align: right;
+
+  small {
+    display: block;
+    margin-top: 8px;
+    color: $text-secondary;
+    font-size: 13px;
+  }
+}
+
+.room {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px 18px;
+
+  border-radius: 999px;
+
+  background: $primary-light;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.viewButton {
+  margin-top: 28px;
+
+  width: 100%;
+  height: 48px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $secondary-light;
+  color: $text-primary;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: $transition;
+
+  &:hover {
+    background: $secondary;
+  }
+}

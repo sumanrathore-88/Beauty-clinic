@@ -1,0 +1,312 @@
+@use "@/styles/variables" as *;
+
+/* ==========================
+   Sidebar
+========================== */
+
+.sidebar {
+  width: 290px;
+  min-width: 290px;
+  height: 100vh;
+
+  position: sticky;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 28px 20px;
+
+  background: $surface;
+  border-right: 1px solid $border-color;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* Hide Scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+/* ==========================
+   Logo
+========================== */
+
+.logoWrapper {
+  padding: 4px 8px 24px;
+}
+
+/* ==========================
+   Menu
+========================== */
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  flex: 1;
+
+  margin-top: 12px;
+}
+
+.menuItem {
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 0 22px;
+
+  border-radius: 18px;
+
+  text-decoration: none;
+
+  color: $text-secondary;
+
+  transition: $transition;
+
+  svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  span {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  &:hover {
+    background: $secondary-light;
+    color: $text-primary;
+  }
+}
+
+.active {
+  background: $secondary;
+  color: $text-primary;
+}
+
+.menuItem small {
+  margin-left: auto;
+
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 999px;
+
+  background: $primary;
+  color: #fff;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ==========================
+   Bottom Section
+========================== */
+
+.bottom {
+  margin-top: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* ==========================
+   Update Card
+========================== */
+
+.updateCard {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 24px;
+
+  border-radius: 28px;
+
+  background: $primary-light;
+}
+
+.cardShapeOne {
+  position: absolute;
+
+  top: -60px;
+  right: -40px;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.cardShapeTwo {
+  position: absolute;
+
+  bottom: -70px;
+  left: -40px;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.cardContent {
+  position: relative;
+  z-index: 2;
+}
+
+.cardLogo {
+  margin-bottom: 20px;
+}
+
+.cardContent p {
+  margin-bottom: 22px;
+
+  font-size: 15px;
+  line-height: 1.8;
+
+  color: $text-primary;
+}
+
+.updateButton {
+  width: 100%;
+  height: 48px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $secondary;
+
+  color: $text-primary;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: $secondary-dark;
+  }
+}
+
+/* ==========================
+   Logout
+========================== */
+
+.logout {
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 0 22px;
+
+  border: none;
+  border-radius: 18px;
+
+  background: #f8f8f8;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  svg {
+    width: 22px;
+    height: 22px;
+
+    color: $text-secondary;
+  }
+
+  span {
+    font-size: 16px;
+    font-weight: 500;
+
+    color: $text-primary;
+  }
+
+  &:hover {
+    background: #f1f1f1;
+  }
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 90px;
+    min-width: 90px;
+
+    padding: 24px 12px;
+  }
+
+  .menuItem {
+    justify-content: center;
+
+    padding: 0;
+
+    span,
+    small {
+      display: none;
+    }
+  }
+
+  .updateCard {
+    display: none;
+  }
+
+  .logout {
+    justify-content: center;
+
+    span {
+      display: none;
+    }
+  }
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    z-index: $z-sidebar;
+
+    transform: translateX(-100%);
+
+    transition: transform 0.3s ease;
+  }
+
+  .open {
+    transform: translateX(0);
+  }
+}

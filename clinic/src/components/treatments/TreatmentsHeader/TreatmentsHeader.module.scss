@@ -1,0 +1,74 @@
+@use "@/styles/variables" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  h1 {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 4px;
+
+    font-size: 14px;
+
+    color: $text-secondary;
+  }
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: rgba($primary, 0.12);
+
+  svg {
+    width: 26px;
+    height: 26px;
+
+    color: $primary;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    h1 {
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+  }
+
+  .icon {
+    width: 48px;
+    height: 48px;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+}

@@ -1,0 +1,100 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: $text-primary;
+    margin-bottom: 6px;
+  }
+
+  p {
+    font-size: 14px;
+    color: $text-secondary;
+  }
+}
+
+.yearSelect {
+  width: 90px;
+  height: 40px;
+
+  padding: 0 14px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $secondary-light;
+
+  color: $text-primary;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  outline: none;
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: $secondary;
+  }
+}
+
+.chart {
+  width: 100%;
+  min-height: 320px;
+
+  .apexcharts-canvas {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 992px) {
+  .card {
+    padding: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .yearSelect {
+    width: 100px;
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    padding: 16px;
+  }
+
+  .title {
+    h3 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+  }
+
+  .chart {
+    min-height: 260px;
+  }
+}
