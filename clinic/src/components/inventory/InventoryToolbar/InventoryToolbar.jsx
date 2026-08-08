@@ -27,60 +27,31 @@ export default function InventoryToolbar({
             type="text"
             placeholder="Search products..."
             value={search}
-            onChange={(e) =>
-              setSearch(e.target.value)
-            }
+            onChange={(e) => setSearch(e.target.value)}
           />
         </div>
 
         <select
+          className={styles.select}
           value={category}
-          onChange={(e) =>
-            setCategory(e.target.value)
-          }
+          onChange={(e) => setCategory(e.target.value)}
         >
-          <option value="All">
-            All Categories
-          </option>
-
-          <option value="Skincare">
-            Skincare
-          </option>
-
-          <option value="Injectable">
-            Injectable
-          </option>
-
-          <option value="Facial">
-            Facial
-          </option>
-
-          <option value="Equipment">
-            Equipment
-          </option>
+          <option value="All">All Categories</option>
+          <option value="Skincare">Skincare</option>
+          <option value="Injectable">Injectable</option>
+          <option value="Facial">Facial</option>
+          <option value="Equipment">Equipment</option>
         </select>
 
         <select
+          className={styles.select}
           value={status}
-          onChange={(e) =>
-            setStatus(e.target.value)
-          }
+          onChange={(e) => setStatus(e.target.value)}
         >
-          <option value="All">
-            All Status
-          </option>
-
-          <option value="In Stock">
-            In Stock
-          </option>
-
-          <option value="Low Stock">
-            Low Stock
-          </option>
-
-          <option value="Out of Stock">
-            Out of Stock
-          </option>
+          <option value="All">All Status</option>
+          <option value="In Stock">In Stock</option>
+          <option value="Low Stock">Low Stock</option>
+          <option value="Out of Stock">Out of Stock</option>
         </select>
       </div>
 
@@ -90,7 +61,6 @@ export default function InventoryToolbar({
           className={styles.export}
         >
           <FiDownload />
-
           Export
         </button>
 
@@ -100,7 +70,6 @@ export default function InventoryToolbar({
           onClick={onAdd}
         >
           <FiPlus />
-
           Add Product
         </button>
       </div>
