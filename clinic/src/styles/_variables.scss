@@ -1,12 +1,15 @@
 /* ==========================================================
    BYUTIE DESIGN SYSTEM
+   Responsive Variables
 ========================================================== */
+
 
 /* ===============================
    TYPOGRAPHY
 ================================ */
 
 $font-primary: "Inter", sans-serif;
+
 
 /* ===============================
    PRIMARY COLORS
@@ -16,6 +19,7 @@ $primary-dark: #f8a896;
 $primary: #ffd3c8;
 $primary-light: #fff1ec;
 
+
 /* ===============================
    SECONDARY COLORS
 ================================ */
@@ -23,6 +27,7 @@ $primary-light: #fff1ec;
 $secondary-dark: #8fd9b5;
 $secondary: #c9efe1;
 $secondary-light: #edf9f4;
+
 
 /* ===============================
    SURFACE
@@ -34,9 +39,11 @@ $background: #f8f8f6;
 
 $background-subtle: #fcfcfb;
 
+
 /* Backward Compatibility */
 
 $bg-subtle: $background-subtle;
+
 
 /* ===============================
    TEXT COLORS
@@ -48,9 +55,11 @@ $text-secondary: #8b919d;
 
 $text-tertiary: #c2c7cf;
 
+
 /* Backward Compatibility */
 
 $text-muted: $text-tertiary;
+
 
 /* ===============================
    BORDER
@@ -58,9 +67,11 @@ $text-muted: $text-tertiary;
 
 $border: #edf1f3;
 
+
 /* Backward Compatibility */
 
 $border-color: $border;
+
 
 /* ===============================
    STATUS COLORS
@@ -78,7 +89,10 @@ $danger-light: #fee2e2;
 $info: #3b82f6;
 $info-light: #dbeafe;
 
-/* Old Dashboard Colors */
+
+/* ===============================
+   CHART COLORS
+================================ */
 
 $chart-green: #bfead9;
 $chart-peach: #ffd3c8;
@@ -86,9 +100,12 @@ $chart-orange: #ffb48f;
 $chart-purple: #cabfff;
 $chart-blue: #b8dfff;
 
+
 /* ===============================
    LAYOUT
 ================================ */
+
+/* Desktop */
 
 $sidebar-width: 290px;
 
@@ -97,6 +114,21 @@ $sidebar-collapse: 92px;
 $header-height: 84px;
 
 $container-width: 1440px;
+
+
+/* Tablet */
+
+$sidebar-tablet-width: 220px;
+
+$header-tablet-height: 72px;
+
+
+/* Mobile */
+
+$sidebar-mobile-width: 280px;
+
+$header-mobile-height: 64px;
+
 
 /* ===============================
    BORDER RADIUS
@@ -116,9 +148,11 @@ $radius-2xl: 30px;
 
 $radius-full: 999px;
 
+
 /* Backward Compatibility */
 
 $radius-round: $radius-full;
+
 
 /* ===============================
    SPACING
@@ -148,6 +182,37 @@ $space-56: 56px;
 
 $space-64: 64px;
 
+
+/* ===============================
+   RESPONSIVE PAGE PADDING
+================================ */
+
+/* Desktop */
+
+$page-padding-desktop: 32px;
+
+
+/* Tablet */
+
+$page-padding-tablet: 24px;
+
+
+/* Mobile */
+
+$page-padding-mobile: 16px;
+
+
+/* ===============================
+   RESPONSIVE GAPS
+================================ */
+
+$gap-desktop: 24px;
+
+$gap-tablet: 20px;
+
+$gap-mobile: 16px;
+
+
 /* ===============================
    SHADOWS
 ================================ */
@@ -160,6 +225,7 @@ $shadow-md: 0 12px 32px rgba(15, 23, 42, .08);
 
 $shadow-lg: 0 20px 50px rgba(15, 23, 42, .12);
 
+
 /* ===============================
    TRANSITIONS
 ================================ */
@@ -169,6 +235,7 @@ $transition-fast: .2s ease;
 $transition: .3s ease;
 
 $transition-slow: .45s ease;
+
 
 /* ===============================
    Z-INDEX
@@ -186,16 +253,85 @@ $z-modal: 1100;
 
 $z-toast: 1200;
 
+
 /* ===============================
    BREAKPOINTS
 ================================ */
 
+/* Mobile */
+
 $mobile: 576px;
+
+
+/* Tablet */
 
 $tablet: 768px;
 
+
+/* Laptop */
+
 $laptop: 992px;
+
+
+/* Desktop */
 
 $desktop: 1200px;
 
+
+/* Wide Desktop */
+
 $wide: 1400px;
+
+
+/* ===============================
+   CONTAINER BREAKPOINTS
+================================ */
+
+$container-mobile: 100%;
+
+$container-tablet: 100%;
+
+$container-desktop: 100%;
+
+
+/* ===============================
+   RESPONSIVE GRID
+================================ */
+
+$grid-columns-desktop: 3;
+
+$grid-columns-tablet: 2;
+
+$grid-columns-mobile: 1;
+
+
+/* ===============================
+   CONTENT WIDTHS
+================================ */
+
+$content-max-width: 1440px;
+
+$content-width-tablet: 100%;
+
+$content-width-mobile: 100%;
+
+
+/* ===============================
+   FORM WIDTHS
+================================ */
+
+$form-max-width: 720px;
+
+
+/* ===============================
+   TOUCH TARGET
+================================ */
+
+$touch-target: 44px;
+
+
+/* ===============================
+   MOBILE SAFE SPACE
+================================ */
+
+$mobile-gutter: 16px;

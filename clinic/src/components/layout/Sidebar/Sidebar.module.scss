@@ -1,12 +1,12 @@
 @use "@/styles/variables" as *;
 
-/* ==========================
-   Sidebar
-========================== */
+/* ==========================================================
+   SIDEBAR
+========================================================== */
 
 .sidebar {
-  width: 290px;
-  min-width: 290px;
+  width: $sidebar-width;
+  min-width: $sidebar-width;
   height: 100vh;
 
   position: sticky;
@@ -23,7 +23,6 @@
   overflow-y: auto;
   overflow-x: hidden;
 
-  /* Hide Scrollbar */
   scrollbar-width: none;
   -ms-overflow-style: none;
 
@@ -34,17 +33,22 @@
   }
 }
 
-/* ==========================
-   Logo
-========================== */
+
+/* ==========================================================
+   LOGO
+========================================================== */
 
 .logoWrapper {
   padding: 4px 8px 24px;
+
+  display: flex;
+  align-items: center;
 }
 
-/* ==========================
-   Menu
-========================== */
+
+/* ==========================================================
+   MENU
+========================================================== */
 
 .menu {
   display: flex;
@@ -57,7 +61,8 @@
 }
 
 .menuItem {
-  height: 58px;
+  width: 100%;
+  min-height: 58px;
 
   display: flex;
   align-items: center;
@@ -71,16 +76,26 @@
 
   color: $text-secondary;
 
-  transition: $transition;
+  transition:
+    background-color $transition-fast,
+    color $transition-fast;
 
   svg {
+    flex: 0 0 auto;
+
     width: 22px;
     height: 22px;
   }
 
   span {
+    min-width: 0;
+
     font-size: 16px;
     font-weight: 500;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   &:hover {
@@ -97,6 +112,8 @@
 .menuItem small {
   margin-left: auto;
 
+  flex: 0 0 22px;
+
   width: 22px;
   height: 22px;
 
@@ -104,7 +121,7 @@
   align-items: center;
   justify-content: center;
 
-  border-radius: 999px;
+  border-radius: $radius-full;
 
   background: $primary;
   color: #fff;
@@ -113,9 +130,10 @@
   font-weight: 600;
 }
 
-/* ==========================
-   Bottom Section
-========================== */
+
+/* ==========================================================
+   BOTTOM SECTION
+========================================================== */
 
 .bottom {
   margin-top: auto;
@@ -126,9 +144,10 @@
   gap: 20px;
 }
 
-/* ==========================
-   Update Card
-========================== */
+
+/* ==========================================================
+   UPDATE CARD
+========================================================== */
 
 .updateCard {
   position: relative;
@@ -180,7 +199,7 @@
 }
 
 .cardContent p {
-  margin-bottom: 22px;
+  margin: 0 0 22px;
 
   font-size: 15px;
   line-height: 1.8;
@@ -190,10 +209,10 @@
 
 .updateButton {
   width: 100%;
-  height: 48px;
+  min-height: 48px;
 
   border: none;
-  border-radius: 999px;
+  border-radius: $radius-full;
 
   background: $secondary;
 
@@ -204,19 +223,27 @@
 
   cursor: pointer;
 
-  transition: $transition;
+  transition:
+    background-color $transition-fast,
+    transform $transition-fast;
 
   &:hover {
     background: $secondary-dark;
   }
+
+  &:active {
+    transform: scale(0.98);
+  }
 }
 
-/* ==========================
-   Logout
-========================== */
+
+/* ==========================================================
+   LOGOUT
+========================================================== */
 
 .logout {
-  height: 56px;
+  width: 100%;
+  min-height: 56px;
 
   display: flex;
   align-items: center;
@@ -231,9 +258,13 @@
 
   cursor: pointer;
 
-  transition: $transition;
+  transition:
+    background-color $transition-fast,
+    transform $transition-fast;
 
   svg {
+    flex: 0 0 auto;
+
     width: 22px;
     height: 22px;
 
@@ -245,33 +276,60 @@
     font-weight: 500;
 
     color: $text-primary;
+
+    white-space: nowrap;
   }
 
   &:hover {
     background: #f1f1f1;
   }
+
+  &:active {
+    transform: scale(0.98);
+  }
 }
 
-/* ==========================
-   Tablet
-========================== */
 
-@media (max-width: 1200px) {
+/* ==========================================================
+   TABLET
+   768px - 1199px
+========================================================== */
+
+@media (max-width: 1199px) {
   .sidebar {
-    width: 90px;
-    min-width: 90px;
+    width: $sidebar-collapse;
+    min-width: $sidebar-collapse;
 
     padding: 24px 12px;
+  }
+
+  .logoWrapper {
+    justify-content: center;
+
+    padding: 4px 4px 24px;
+  }
+
+  .menu {
+    gap: 10px;
   }
 
   .menuItem {
     justify-content: center;
 
+    min-height: 52px;
+
     padding: 0;
+
+    border-radius: 16px;
 
     span,
     small {
       display: none;
+    }
+
+    svg {
+      width: 21px;
+      height: 21px;
     }
   }
 
@@ -282,31 +340,218 @@
   .logout {
     justify-content: center;
 
+    min-height: 52px;
+
+    padding: 0;
+
+    border-radius: 16px;
+
     span {
       display: none;
     }
   }
 }
 
-/* ==========================
-   Mobile
-========================== */
 
-@media (max-width: 768px) {
+/* ==========================================================
+   SMALL TABLET
+   768px - 991px
+========================================================== */
+
+@media (max-width: 991px) {
   .sidebar {
+    width: $sidebar-collapse;
+    min-width: $sidebar-collapse;
+
+    padding: 20px 10px;
+  }
+
+  .menuItem {
+    min-height: 50px;
+  }
+}
+
+
+/* ==========================================================
+   MOBILE
+   Below 768px
+========================================================== */
+
+@media (max-width: 767px) {
+  .sidebar {
+    width: $sidebar-mobile-width;
+    min-width: $sidebar-mobile-width;
+    height: 100dvh;
+
     position: fixed;
 
-    left: 0;
     top: 0;
+    left: 0;
 
     z-index: $z-sidebar;
+
+    padding: 24px 16px;
 
     transform: translateX(-100%);
 
     transition: transform 0.3s ease;
+
+    box-shadow: $shadow-lg;
   }
 
-  .open {
+  /*
+    Add className={styles.open}
+    when mobile menu is opened.
+  */
+
+  .sidebar.open {
     transform: translateX(0);
+  }
+
+  .logoWrapper {
+    justify-content: flex-start;
+
+    padding: 4px 8px 24px;
+  }
+
+  .menu {
+    gap: 8px;
+
+    margin-top: 8px;
+  }
+
+  .menuItem {
+    justify-content: flex-start;
+
+    min-height: 52px;
+
+    gap: 16px;
+
+    padding: 0 18px;
+
+    border-radius: 16px;
+
+    span {
+      display: block;
+
+      font-size: 15px;
+    }
+
+    small {
+      display: flex;
+    }
+
+    svg {
+      width: 21px;
+      height: 21px;
+    }
+  }
+
+  .updateCard {
+    display: block;
+
+    padding: 20px;
+
+    border-radius: 22px;
+  }
+
+  .cardContent p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .updateButton {
+    min-height: 44px;
+
+    font-size: 14px;
+  }
+
+  .logout {
+    justify-content: flex-start;
+
+    min-height: 52px;
+
+    padding: 0 18px;
+
+    border-radius: 16px;
+
+    span {
+      display: block;
+
+      font-size: 15px;
+    }
+  }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   Below 576px
+========================================================== */
+
+@media (max-width: 575px) {
+  .sidebar {
+    width: min(
+      $sidebar-mobile-width,
+      calc(100vw - 40px)
+    );
+
+    min-width: min(
+      $sidebar-mobile-width,
+      calc(100vw - 40px)
+    );
+
+    padding: 20px 14px;
+  }
+
+  .logoWrapper {
+    padding-bottom: 20px;
+  }
+
+  .menuItem {
+    min-height: 50px;
+
+    padding: 0 16px;
+
+    span {
+      font-size: 14px;
+    }
+  }
+
+  .bottom {
+    gap: 12px;
+  }
+
+  .updateCard {
+    padding: 18px;
+  }
+
+  .logout {
+    min-height: 50px;
+
+    padding: 0 16px;
+  }
+}
+
+
+/* ==========================================================
+   EXTRA SMALL DEVICES
+   Below 400px
+========================================================== */
+
+@media (max-width: 399px) {
+  .sidebar {
+    width: calc(100vw - 24px);
+    min-width: calc(100vw - 24px);
+
+    padding: 18px 12px;
+  }
+
+  .menuItem {
+    padding: 0 14px;
+  }
+
+  .updateCard {
+    padding: 16px;
   }
 }
