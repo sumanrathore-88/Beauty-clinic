@@ -1,0 +1,154 @@
+@use "@/styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  z-index: 999;
+}
+
+.modal {
+  width: 430px;
+  max-width: 95%;
+
+  padding: 32px;
+
+  background: $surface;
+
+  border-radius: 24px;
+
+  text-align: center;
+
+  box-shadow: $shadow-lg;
+}
+
+.icon {
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(239, 68, 68, 0.12);
+
+  svg {
+    width: 34px;
+    height: 34px;
+
+    color: #ef4444;
+  }
+}
+
+.modal h2 {
+  margin-bottom: 12px;
+
+  font-size: 26px;
+  font-weight: 700;
+
+  color: $text-primary;
+}
+
+.modal p {
+  margin-bottom: 24px;
+
+  color: $text-secondary;
+
+  line-height: 1.6;
+}
+
+.info {
+  padding: 18px;
+
+  margin-bottom: 28px;
+
+  border-radius: 16px;
+
+  background: #f8fafc;
+
+  h4 {
+    margin-bottom: 8px;
+
+    color: $text-primary;
+  }
+
+  span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: $primary;
+
+    font-weight: 600;
+  }
+
+  small {
+    color: $text-secondary;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+
+  gap: 14px;
+}
+
+.cancel,
+.delete {
+  min-width: 140px;
+
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.25s;
+}
+
+.cancel {
+  background: #eef2f7;
+  color: $text-primary;
+
+  &:hover {
+    background: #e5e7eb;
+  }
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+
+  &:hover {
+    background: #dc2626;
+  }
+}
+
+@media (max-width: 576px) {
+  .modal {
+    padding: 24px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .cancel,
+  .delete {
+    width: 100%;
+  }
+}

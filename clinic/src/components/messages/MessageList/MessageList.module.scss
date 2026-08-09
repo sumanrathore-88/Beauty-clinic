@@ -1,0 +1,104 @@
+@use "@/styles/variables" as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+
+  background: $surface;
+
+  border: 1px solid $border-color;
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 20px;
+
+  border-bottom: 1px solid $border-color;
+
+  svg {
+    color: $text-secondary;
+    font-size: 20px;
+  }
+
+  input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 15px;
+    color: $text-primary;
+  }
+}
+
+.tabs {
+  display: flex;
+
+  padding: 18px 20px;
+
+  gap: 12px;
+
+  button {
+    height: 40px;
+
+    padding: 0 20px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: #f5f7fb;
+
+    cursor: pointer;
+
+    transition: $transition;
+  }
+}
+
+.active {
+  background: $primary !important;
+  color: #fff;
+}
+
+.list {
+  flex: 1;
+
+  overflow-y: auto;
+}
+
+.newMessage {
+  height: 54px;
+
+  margin: 20px;
+
+  border: none;
+  border-radius: 16px;
+
+  background: $primary;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary-dark;
+  }
+}

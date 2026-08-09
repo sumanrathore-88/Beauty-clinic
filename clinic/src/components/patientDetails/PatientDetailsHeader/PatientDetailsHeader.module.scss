@@ -1,0 +1,161 @@
+@use "@/styles/variables" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: 30px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  p {
+    margin: 0;
+    color: $text-secondary;
+    font-size: 14px;
+  }
+}
+
+.back {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: $surface;
+
+  color: $text-primary;
+
+  text-decoration: none;
+
+  box-shadow: $shadow-sm;
+
+  transition: .25s;
+
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  position: relative;
+
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: $surface;
+
+  cursor: pointer;
+
+  box-shadow: $shadow-sm;
+
+  transition: .25s;
+
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+
+  width: 18px;
+  height: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #ef4444;
+  color: #fff;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 8px 16px;
+
+  background: $surface;
+
+  border-radius: 999px;
+
+  box-shadow: $shadow-sm;
+
+  img {
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 15px;
+    color: $text-primary;
+  }
+
+  span {
+    display: block;
+    font-size: 13px;
+    color: $text-secondary;
+  }
+}
+
+@media (max-width: 992px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile {
+    flex: 1;
+  }
+
+  .left h1 {
+    font-size: 24px;
+  }
+}

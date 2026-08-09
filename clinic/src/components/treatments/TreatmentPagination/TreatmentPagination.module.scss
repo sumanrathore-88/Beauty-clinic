@@ -1,0 +1,74 @@
+@use "@/styles/variables" as *;
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+
+  margin-top: 32px;
+}
+
+.arrow,
+.pages button {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.arrow {
+  background: #f3f4f6;
+  color: $text-primary;
+
+  &:hover:not(:disabled) {
+    background: $primary;
+    color: #fff;
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.pages {
+  display: flex;
+  gap: 10px;
+
+  button {
+    background: #f3f4f6;
+    color: $text-primary;
+    font-weight: 600;
+
+    &:hover {
+      background: rgba($primary, 0.15);
+    }
+  }
+}
+
+.active {
+  background: $primary !important;
+  color: #fff !important;
+}
+
+@media (max-width: 576px) {
+  .pagination {
+    gap: 8px;
+  }
+
+  .arrow,
+  .pages button {
+    width: 36px;
+    height: 36px;
+  }
+}

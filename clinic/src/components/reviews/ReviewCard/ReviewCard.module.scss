@@ -1,0 +1,174 @@
+@use "@/styles/variables" as *;
+
+.card {
+  display: grid;
+  grid-template-columns: 36px 72px 1fr 190px 140px 170px;
+
+  align-items: center;
+
+  gap: 24px;
+
+  padding: 22px;
+
+  background: $surface;
+
+  border: 1px solid transparent;
+  border-radius: 24px;
+
+  transition: $transition;
+
+  &:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .06);
+  }
+}
+
+.selected {
+  border-color: #83d9b7;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+
+  border: 2px solid #d9d9d9;
+  border-radius: 6px;
+
+  background: #fff;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #18b57d;
+
+  svg {
+    font-size: 14px;
+  }
+}
+
+.avatar {
+  img {
+    border-radius: 16px;
+    object-fit: cover;
+  }
+}
+
+.content {
+  min-width: 0;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 10px;
+    color: $text-secondary;
+    line-height: 1.7;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  span {
+    color: $text-secondary;
+    font-size: 14px;
+  }
+}
+
+.treatment {
+  small {
+    display: block;
+    margin-bottom: 8px;
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+  }
+}
+
+.rating {
+  display: flex;
+  gap: 5px;
+
+  svg {
+    color: #f8b940;
+    font-size: 18px;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.archive {
+  height: 42px;
+  padding: 0 22px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #e8f8ef;
+  color: #266b52;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #f6f7fb;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+@media (max-width: 1200px) {
+  .card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+}

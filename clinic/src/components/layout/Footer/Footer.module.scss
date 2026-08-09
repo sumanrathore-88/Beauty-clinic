@@ -1,0 +1,117 @@
+@use "@/styles/variables" as *;
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  min-height: 56px;
+  padding: 18px 32px;
+
+  background: $surface;
+  border-top: 1px solid $border-color;
+
+  color: $text-secondary;
+  font-size: 14px;
+}
+
+.copyright {
+  flex-shrink: 0;
+
+  color: $text-secondary;
+  white-space: nowrap;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 36px;
+
+  flex: 1;
+  min-width: 0;
+
+  a {
+    color: $text-secondary;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: $transition;
+
+    &:hover {
+      color: $primary-dark;
+    }
+  }
+}
+
+.social {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  flex-shrink: 0;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: $text-secondary;
+    text-decoration: none;
+
+    transition: $transition;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    &:hover {
+      color: $primary-dark;
+    }
+  }
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 992px) {
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+
+    text-align: center;
+
+    gap: 16px;
+    padding: 20px 24px;
+  }
+
+  .links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 576px) {
+  .footer {
+    padding: 20px;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .social {
+    gap: 14px;
+  }
+}

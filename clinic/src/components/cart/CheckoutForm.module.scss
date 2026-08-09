@@ -1,0 +1,91 @@
+@use "@/styles/variables" as *;
+
+.card {
+  padding: 30px;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-sm;
+
+  h2 {
+    margin-bottom: 24px;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+}
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+
+  label {
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: $text-primary;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid $border-color;
+
+    border-radius: $radius-md;
+
+    background: $surface;
+
+    font-size: 15px;
+
+    color: $text-primary;
+
+    outline: none;
+
+    transition: $transition;
+
+    &:focus {
+      border-color: $primary-dark;
+    }
+  }
+
+  textarea {
+    resize: vertical;
+
+    min-height: 120px;
+  }
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: auto;
+  }
+}

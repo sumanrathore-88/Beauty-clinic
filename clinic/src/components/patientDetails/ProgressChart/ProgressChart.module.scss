@@ -1,0 +1,30 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+
+  span {
+    font-size: 13px;
+    color: $text-secondary;
+  }
+}

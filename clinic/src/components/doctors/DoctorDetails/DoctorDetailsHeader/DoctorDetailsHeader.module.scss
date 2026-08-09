@@ -1,0 +1,118 @@
+@use "@/styles/variables" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  text-decoration: none;
+
+  color: $text-secondary;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: .25s;
+
+  svg {
+    font-size: 16px;
+  }
+
+  &:hover {
+    color: $primary;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #eef9f4;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  svg {
+    font-size: 18px;
+    color: $text-primary;
+  }
+
+  &:hover {
+    background: $primary;
+
+    svg {
+      color: white;
+    }
+  }
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  img {
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  span {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+    color: $text-secondary;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,54 @@
+@use "@/styles/variables" as *;
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 12px;
+}
+
+.pagination button {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid $border-color;
+
+  border-radius: $radius-md;
+
+  background: $surface;
+
+  color: $text-primary;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover:not(:disabled) {
+    background: $primary;
+
+    border-color: $primary;
+
+    color: #fff;
+  }
+
+  &:disabled {
+    opacity: .45;
+
+    cursor: not-allowed;
+  }
+}
+
+.active {
+  background: $primary !important;
+
+  border-color: $primary !important;
+
+  color: #fff !important;
+}

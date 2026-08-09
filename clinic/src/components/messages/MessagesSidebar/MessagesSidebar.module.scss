@@ -1,0 +1,17 @@
+@use "@/styles/variables" as *;
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  height: 100%;
+
+  min-width: 0;
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    display: none;
+  }
+}

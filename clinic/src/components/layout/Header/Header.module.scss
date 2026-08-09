@@ -1,0 +1,471 @@
+@use "@/styles/variables" as *;
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.header {
+  width: 100%;
+
+  background: $surface;
+
+  border-bottom: 1px solid $border-color;
+
+  position: relative;
+  z-index: $z-sticky;
+}
+
+
+/* ==========================================================
+   TOP
+========================================================== */
+
+.top {
+  width: 100%;
+
+  min-height: $header-height;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 16px 32px;
+}
+
+
+/* ==========================================================
+   PAGE TITLE
+========================================================== */
+
+.top h1 {
+  min-width: 0;
+
+  margin: 0;
+
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  color: $text-primary;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* ==========================================================
+   RIGHT ACTIONS
+========================================================== */
+
+.right {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-left: auto;
+
+  flex-shrink: 0;
+}
+
+
+/* ==========================================================
+   ICON BUTTON
+========================================================== */
+
+.icon {
+  position: relative;
+
+  flex: 0 0 50px;
+
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: $radius-full;
+
+  background: $background;
+
+  color: $text-primary;
+
+  cursor: pointer;
+
+  transition:
+    background-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+
+  svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  &:hover {
+    background: $primary-light;
+
+    color: $primary-dark;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  small {
+    position: absolute;
+
+    top: 4px;
+    right: 2px;
+
+    min-width: 18px;
+    height: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 5px;
+
+    border-radius: $radius-full;
+
+    background: $primary;
+
+    color: #fff;
+
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1;
+  }
+}
+
+
+/* ==========================================================
+   NOTIFICATION DOT
+========================================================== */
+
+.notificationDot {
+  position: absolute;
+
+  top: 10px;
+  right: 10px;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: $danger;
+
+  border: 2px solid $surface;
+}
+
+
+/* ==========================================================
+   PROFILE
+========================================================== */
+
+.profile {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-left: 8px;
+
+  min-width: 0;
+
+  img {
+    flex: 0 0 auto;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+  }
+}
+
+
+/* ==========================================================
+   PROFILE INFORMATION
+========================================================== */
+
+.profileInfo {
+  min-width: 0;
+
+  h4 {
+    margin: 0;
+
+    color: $text-primary;
+
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  p {
+    margin: 3px 0 0;
+
+    color: $text-secondary;
+
+    font-size: 14px;
+    line-height: 1.3;
+
+    white-space: nowrap;
+  }
+}
+
+
+/* ==========================================================
+   LARGE TABLET / SMALL DESKTOP
+   992px - 1199px
+========================================================== */
+
+@media (max-width: 1199px) {
+  .top {
+    min-height: $header-tablet-height;
+
+    padding: 14px 24px;
+
+    gap: 20px;
+  }
+
+  .top h1 {
+    font-size: 36px;
+  }
+
+  .right {
+    gap: 10px;
+  }
+
+  .icon {
+    flex-basis: 46px;
+
+    width: 46px;
+    height: 46px;
+
+    svg {
+      width: 21px;
+      height: 21px;
+    }
+  }
+
+  .profile {
+    gap: 10px;
+
+    img {
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  .profileInfo {
+    h4 {
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+  }
+}
+
+
+/* ==========================================================
+   TABLET
+   768px - 991px
+========================================================== */
+
+@media (max-width: 991px) {
+  .top {
+    min-height: auto;
+
+    padding: 16px 20px;
+
+    flex-wrap: wrap;
+  }
+
+  .top h1 {
+    flex: 1 1 auto;
+
+    width: auto;
+
+    font-size: 34px;
+  }
+
+  .right {
+    width: auto;
+
+    justify-content: flex-end;
+  }
+}
+
+
+/* ==========================================================
+   MOBILE
+   Below 768px
+========================================================== */
+
+@media (max-width: 767px) {
+  .top {
+    min-height: $header-mobile-height;
+
+    padding: 12px 16px;
+
+    flex-wrap: nowrap;
+
+    gap: 12px;
+  }
+
+  .top h1 {
+    flex: 1;
+
+    font-size: 28px;
+  }
+
+  .right {
+    width: auto;
+
+    gap: 8px;
+
+    margin-left: auto;
+  }
+
+  .icon {
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    small {
+      top: 2px;
+      right: 1px;
+
+      min-width: 16px;
+      height: 16px;
+
+      padding: 0 4px;
+
+      font-size: 9px;
+    }
+  }
+
+  .notificationDot {
+    top: 7px;
+    right: 7px;
+
+    width: 7px;
+    height: 7px;
+  }
+
+  .profile {
+    margin-left: 2px;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .profileInfo {
+    display: none;
+  }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   Below 576px
+========================================================== */
+
+@media (max-width: 575px) {
+  .top {
+    padding: 10px 14px;
+
+    gap: 8px;
+  }
+
+  .top h1 {
+    font-size: 24px;
+  }
+
+  .right {
+    gap: 6px;
+  }
+
+  .icon {
+    flex-basis: 40px;
+
+    width: 40px;
+    height: 40px;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .profile {
+    img {
+      width: 38px;
+      height: 38px;
+    }
+  }
+}
+
+
+/* ==========================================================
+   EXTRA SMALL MOBILE
+   Below 400px
+========================================================== */
+
+@media (max-width: 399px) {
+  .top {
+    padding: 10px 12px;
+  }
+
+  .top h1 {
+    font-size: 22px;
+  }
+
+  /*
+    Hide less-important actions on very small screens
+    if all icons cannot fit comfortably.
+  */
+
+  .right {
+    gap: 4px;
+  }
+
+  .icon {
+    flex-basis: 38px;
+
+    width: 38px;
+    height: 38px;
+  }
+
+  .profile {
+    img {
+      width: 36px;
+      height: 36px;
+    }
+  }
+}

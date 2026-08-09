@@ -1,0 +1,149 @@
+@use "@/styles/variables" as *;
+
+.calendar {
+  background: $surface;
+
+  border: 1px solid $border-color;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.header {
+  display: grid;
+
+  grid-template-columns: 90px repeat(4, 1fr);
+
+  border-bottom: 1px solid $border-color;
+}
+
+.utc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 82px;
+
+  border-right: 1px solid $border-color;
+
+  color: $text-secondary;
+
+  font-size: 14px;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 82px;
+
+  border-right: 1px solid $border-color;
+
+  &:last-child {
+    border-right: none;
+  }
+
+  span {
+    margin-bottom: 6px;
+
+    font-size: 14px;
+
+    color: $text-secondary;
+  }
+
+  strong {
+    font-size: 32px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+}
+
+.body {
+  display: flex;
+
+  min-height: 640px;
+}
+
+.timeline {
+  width: 90px;
+
+  border-right: 1px solid $border-color;
+
+  flex-shrink: 0;
+}
+
+.time {
+  height: 100px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 16px;
+
+  border-bottom: 1px solid #edf2f5;
+
+  color: $text-secondary;
+
+  font-size: 13px;
+}
+
+.columns {
+  flex: 1;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.column {
+  position: relative;
+
+  border-right: 1px solid #edf2f5;
+
+  &:last-child {
+    border-right: none;
+  }
+}
+
+.slot {
+  height: 100px;
+
+  border-bottom: 1px solid #edf2f5;
+}
+
+.column article {
+  position: absolute;
+
+  left: 8px;
+  right: 8px;
+}
+
+@media (max-width: 1400px) {
+  .calendar {
+    overflow-x: auto;
+  }
+
+  .header {
+    min-width: 1100px;
+  }
+
+  .body {
+    min-width: 1100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .day strong {
+    font-size: 24px;
+  }
+
+  .utc,
+  .timeline {
+    width: 70px;
+  }
+}

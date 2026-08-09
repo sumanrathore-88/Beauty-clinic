@@ -1,0 +1,174 @@
+@use "@/styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(0, 0, 0, .45);
+
+  z-index: $z-modal;
+}
+
+.modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 900px;
+
+  display: grid;
+  grid-template-columns: 320px 1fr;
+
+  gap: 32px;
+
+  padding: 32px;
+
+  background: $surface;
+
+  border-radius: $radius-xl;
+
+  box-shadow: $shadow-lg;
+}
+
+.close {
+  position: absolute;
+
+  top: 20px;
+  right: 20px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: $background;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary;
+
+    color: #fff;
+  }
+}
+
+.image {
+  img {
+    width: 100%;
+    height: auto;
+
+    border-radius: $radius-lg;
+
+    object-fit: cover;
+  }
+}
+
+.category {
+  display: inline-block;
+
+  margin-bottom: 16px;
+
+  padding: 8px 16px;
+
+  border-radius: $radius-round;
+
+  background: $primary-light;
+
+  color: $primary-dark;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.content h2 {
+  margin-bottom: 24px;
+
+  color: $text-primary;
+}
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+
+  margin-bottom: 32px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+  }
+
+  label {
+    font-size: 13px;
+
+    color: $text-secondary;
+  }
+
+  span {
+    font-weight: 600;
+
+    color: $text-primary;
+  }
+}
+
+.status {
+  color: $primary-dark !important;
+}
+
+.button {
+  width: 180px;
+  height: 48px;
+
+  border: none;
+
+  border-radius: $radius-md;
+
+  background: $primary;
+
+  color: $text-primary;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary-dark;
+
+    color: #fff;
+  }
+}
+
+@media (max-width: 768px) {
+  .modal {
+    grid-template-columns: 1fr;
+
+    padding: 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

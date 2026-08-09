@@ -1,0 +1,114 @@
+@use "@/styles/variables" as *;
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  padding: 24px;
+  background: $surface;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-sm;
+
+  h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: $text-primary;
+  }
+
+  textarea {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 14px;
+    resize: none;
+
+    border: 1px solid $border-color;
+    border-radius: $radius-md;
+    outline: none;
+
+    &:focus {
+      border-color: $primary-dark;
+    }
+  }
+
+  button {
+    width: 100%;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    border: none;
+    border-radius: $radius-md;
+
+    background: $primary;
+
+    color: $text-primary;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: $transition;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    &:hover {
+      background: $primary-dark;
+      color: #fff;
+    }
+  }
+}
+
+.doctor {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-bottom: 20px;
+
+  img {
+    width: 64px;
+    height: 64px;
+
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  h4 {
+    margin-bottom: 4px;
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+  }
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 16px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  span {
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $primary-dark;
+  }
+}

@@ -1,0 +1,125 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    color: $text-secondary;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.report {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px;
+
+  border-radius: 18px;
+
+  background: #fafbfc;
+
+  transition: .25s;
+
+  &:hover {
+    background: #f4f7fa;
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon {
+  width: 54px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #ffe8dd;
+
+  color: #ef6b5b;
+
+  svg {
+    font-size: 22px;
+  }
+}
+
+.details {
+  h4 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  span {
+    display: block;
+    color: $text-secondary;
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  small {
+    color: #9aa5b1;
+    font-size: 12px;
+  }
+}
+
+.download {
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eef9f4;
+
+  color: $primary;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}

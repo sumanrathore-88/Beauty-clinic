@@ -1,0 +1,142 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    border: none;
+    background: transparent;
+    color: $primary;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px;
+
+  border: 1px solid #edf1f4;
+  border-radius: 18px;
+
+  transition: .25s;
+
+  &:hover {
+    border-color: $primary;
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: rgba(95, 196, 184, .12);
+  color: $primary;
+}
+
+.left h4 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: $text-primary;
+}
+
+.left span {
+  color: $text-secondary;
+  font-size: 13px;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: $text-secondary;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+
+  small {
+    color: $text-secondary;
+  }
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.available {
+  background: #dff7ef;
+  color: #2b8f71;
+}
+
+.busy {
+  background: #ffe8dd;
+  color: #ef6b5b;
+}
+
+.offline {
+  background: #ececec;
+  color: #666;
+}
+
+@media (max-width: 992px) {
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .center,
+  .right {
+    width: 100%;
+  }
+
+  .right {
+    align-items: flex-start;
+  }
+}

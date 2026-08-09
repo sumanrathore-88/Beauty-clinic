@@ -1,0 +1,178 @@
+@use "@/styles/variables" as *;
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  flex-wrap: wrap;
+}
+
+.filterButton {
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 18px;
+
+  border: 1px solid $border-color;
+  border-radius: 999px;
+
+  background: $surface;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  &:hover {
+    border-color: $primary;
+  }
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+.select {
+  position: relative;
+
+  select {
+    appearance: none;
+
+    height: 46px;
+    min-width: 170px;
+
+    padding: 0 42px 0 16px;
+
+    border: 1px solid $border-color;
+    border-radius: 999px;
+
+    background: $surface;
+
+    outline: none;
+
+    cursor: pointer;
+
+    font-size: 14px;
+  }
+
+  svg {
+    position: absolute;
+
+    right: 16px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+
+    color: $text-secondary;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  flex-wrap: wrap;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+
+  width: 320px;
+  height: 46px;
+
+  padding: 0 16px;
+
+  border: 1px solid $border-color;
+  border-radius: 999px;
+
+  background: $surface;
+
+  svg {
+    color: $text-secondary;
+  }
+
+  input {
+    flex: 1;
+
+    margin-left: 10px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 14px;
+  }
+}
+
+.addButton {
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 0 22px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $primary;
+  color: #fff;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: $transition;
+
+  &:hover {
+    background: $primary-dark;
+  }
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 992px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filters,
+  .right {
+    width: 100%;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .addButton {
+    width: 100%;
+  }
+}

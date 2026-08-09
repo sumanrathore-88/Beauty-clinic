@@ -1,0 +1,109 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    border: none;
+    background: transparent;
+    color: $primary;
+    cursor: pointer;
+    font-weight: 600;
+  }
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    padding: 16px;
+    text-align: left;
+    color: $text-secondary;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  td {
+    padding: 18px 16px;
+    border-top: 1px solid #edf1f4;
+    vertical-align: middle;
+  }
+
+  strong {
+    display: block;
+    color: $text-primary;
+    margin-bottom: 4px;
+  }
+
+  small {
+    color: $text-secondary;
+  }
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.completed {
+  background: #dff7ef;
+  color: #2b8f71;
+}
+
+.scheduled {
+  background: #eef4ff;
+  color: #4b7bec;
+}
+
+.inprogress {
+  background: #fff4d8;
+  color: #d97706;
+}
+
+.view {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #eef5ff;
+  color: #4b7bec;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  &:hover {
+    background: #4b7bec;
+    color: white;
+  }
+}

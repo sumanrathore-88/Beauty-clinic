@@ -1,0 +1,38 @@
+@use "@/styles/variables" as *;
+
+.page {
+  display: grid;
+
+  grid-template-columns:
+    280px
+    360px
+    minmax(0, 1fr);
+
+  gap: 24px;
+
+  height: calc(100vh - 190px);
+
+  min-height: 720px;
+}
+
+@media (max-width: 1400px) {
+  .page {
+    grid-template-columns:
+      260px
+      330px
+      minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1200px) {
+  .page {
+    grid-template-columns: 320px 1fr;
+  }
+}
+
+@media (max-width: 992px) {
+  .page {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+}

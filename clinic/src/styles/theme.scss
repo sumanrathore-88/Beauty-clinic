@@ -1,0 +1,84 @@
+@use "@/styles/variables" as *;
+
+/* =========================================
+   GLOBAL THEME
+========================================= */
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: $background;
+  color: $text-primary;
+  font-family: $font-primary;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================================
+   RESPONSIVE CONTAINER
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 $page-padding-desktop;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: $laptop) {
+  .container {
+    padding: 0 $page-padding-tablet;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: $tablet) {
+  .container {
+    padding: 0 $page-padding-mobile;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: $mobile) {
+  .container {
+    padding: 0 $mobile-gutter;
+  }
+}

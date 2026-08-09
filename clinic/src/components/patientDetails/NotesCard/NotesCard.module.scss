@@ -1,0 +1,118 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    height: 40px;
+    padding: 0 16px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: $primary;
+    color: white;
+
+    cursor: pointer;
+    font-weight: 600;
+
+    transition: .25s;
+
+    &:hover {
+      background: $primary-dark;
+    }
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.note {
+  padding: 18px;
+  border-radius: 18px;
+  background: #fafbfc;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-bottom: 14px;
+
+  h4 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  span {
+    font-size: 13px;
+    color: $text-secondary;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+
+  button {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #eef4ff;
+    color: #4b7bec;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+    &:last-child {
+      background: #ffe8e8;
+      color: #ef4444;
+    }
+
+    &:hover {
+      transform: scale(1.08);
+    }
+  }
+}
+
+.note p {
+  margin: 0;
+  line-height: 1.7;
+  color: $text-secondary;
+}

@@ -1,0 +1,158 @@
+@use "@/styles/variables" as *;
+
+.card {
+  background: $surface;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: $shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+
+  h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: $text-primary;
+  }
+
+  button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    color: $text-secondary;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bill {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  background: #fafbfc;
+
+  transition: .25s;
+
+  &:hover {
+    background: #f3f6f8;
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #eef9f4;
+  color: $primary;
+
+  svg {
+    font-size: 22px;
+  }
+}
+
+.info {
+  h4 {
+    margin: 0 0 6px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: $text-primary;
+  }
+
+  span {
+    display: block;
+    font-size: 13px;
+    color: $text-secondary;
+  }
+
+  small {
+    display: block;
+    margin-top: 4px;
+    color: #9aa5b1;
+    font-size: 12px;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  strong {
+    min-width: 60px;
+    text-align: right;
+    color: $text-primary;
+  }
+}
+
+.badge {
+  padding: 6px 14px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.paid {
+  background: #dff7ef;
+  color: #2b8f71;
+}
+
+.pending {
+  background: #fff4d8;
+  color: #d97706;
+}
+
+.download {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eef4ff;
+  color: #4b7bec;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  &:hover {
+    background: #4b7bec;
+    color: white;
+  }
+}

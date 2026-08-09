@@ -1,0 +1,282 @@
+@use "@/styles/variables" as *;
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+
+  background: $surface;
+
+  border-radius: 24px;
+
+  box-shadow: $shadow-sm;
+
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  min-width: 1200px;
+
+  border-collapse: collapse;
+
+  thead {
+    background: #f8fafc;
+
+    th {
+      padding: 18px 20px;
+
+      text-align: left;
+
+      font-size: 14px;
+      font-weight: 700;
+
+      color: $text-primary;
+
+      white-space: nowrap;
+    }
+  }
+
+  tbody {
+    tr {
+      border-top: 1px solid #edf2f7;
+
+      transition: all 0.25s ease;
+
+      &:hover {
+        background: #fafcff;
+        transform: scale(1.002);
+      }
+    }
+
+    td {
+      padding: 18px 20px;
+
+      font-size: 14px;
+
+      color: $text-secondary;
+
+      vertical-align: middle;
+
+      white-space: nowrap;
+    }
+  }
+}
+
+.patient {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  img {
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid #eef2f7;
+  }
+
+  h4 {
+    margin: 0 0 4px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: $text-primary;
+  }
+
+  span {
+    font-size: 13px;
+
+    color: $text-secondary;
+  }
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 700;
+
+  color: $primary;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 90px;
+
+  padding: 8px 16px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: 0.25s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.paid {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.actionsHead {
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  button {
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    svg {
+      font-size: 18px;
+    }
+  }
+}
+
+.view {
+  background: #eff6ff;
+  color: #2563eb;
+
+  &:hover {
+    background: #2563eb;
+    color: #fff;
+  }
+}
+
+.edit {
+  background: #eef2ff;
+  color: #4f46e5;
+
+  &:hover {
+    background: #4f46e5;
+    color: #fff;
+  }
+}
+
+.delete {
+  background: #fee2e2;
+  color: #dc2626;
+
+  &:hover {
+    background: #dc2626;
+    color: #fff;
+  }
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 20px;
+
+  background: $surface;
+
+  border-radius: 24px;
+
+  box-shadow: $shadow-sm;
+
+  text-align: center;
+
+  h3 {
+    margin-bottom: 10px;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: $text-primary;
+  }
+
+  p {
+    color: $text-secondary;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .table {
+    min-width: 1100px;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table {
+    min-width: 1000px;
+  }
+
+  .patient {
+    gap: 10px;
+
+    h4 {
+      font-size: 14px;
+    }
+
+    span {
+      font-size: 12px;
+    }
+  }
+
+  .actions {
+    gap: 8px;
+
+    button {
+      width: 36px;
+      height: 36px;
+
+      svg {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .badge {
+    min-width: 80px;
+
+    padding: 6px 12px;
+
+    font-size: 12px;
+  }
+}

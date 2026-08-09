@@ -1,0 +1,16 @@
+@use "@/styles/variables" as *;
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+
+  span {
+    font-size: 30px;
+    font-weight: 500;
+    color: $text-primary;
+    line-height: 1;
+  }
+}

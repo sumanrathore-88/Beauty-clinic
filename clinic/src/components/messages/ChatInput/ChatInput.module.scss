@@ -1,0 +1,143 @@
+@use "@/styles/variables" as *;
+
+.wrapper {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 20px 24px;
+
+  border-top: 1px solid $border-color;
+
+  background: $surface;
+}
+
+.icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f5f7fb;
+
+  cursor: pointer;
+
+  transition: $transition;
+
+  svg {
+    font-size: 20px;
+    color: $text-secondary;
+  }
+
+  &:hover {
+    background: rgba($primary, 0.12);
+
+    svg {
+      color: $primary;
+    }
+  }
+}
+
+.wrapper input {
+  flex: 1;
+
+  height: 48px;
+
+  padding: 0 18px;
+
+  border: 1px solid $border-color;
+  border-radius: 999px;
+
+  background: #fff;
+
+  outline: none;
+
+  font-size: 15px;
+  color: $text-primary;
+
+  transition: $transition;
+
+  &:focus {
+    border-color: $primary;
+  }
+
+  &::placeholder {
+    color: $text-secondary;
+  }
+}
+
+.send {
+  height: 48px;
+
+  padding: 0 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: $primary;
+  color: #fff;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: $transition;
+
+  &:hover:not(:disabled) {
+    background: $primary-dark;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  svg {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+
+  .wrapper input {
+    order: 1;
+    width: 100%;
+  }
+
+  .send {
+    flex: 1;
+  }
+}
+
+@media (max-width: 576px) {
+  .icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .send {
+    span {
+      display: none;
+    }
+
+    width: 48px;
+    padding: 0;
+  }
+}
